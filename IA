@@ -1,0 +1,31 @@
+O que Aprendi no Language Studio:
+
+-Análise de Sentimento: A ferramenta é eficaz para categorizar o tom do texto se é: positivo, negativo, neutro. É crucial para a análise de dados de feedback de 
+clientes ou para monitorar a reputação da marca em mídias sociais. A precisão pode ser melhorada com a personalização de modelos.
+
+-Reconhecimento de Entidades (NER): A prática foca como ela identifica e separa nomes de pessoas, lugares, datas e empresas em um texto. É a base pra organizar dados que chegam
+todos bagunçados, tipo em e-mails ou notícias.
+
+-Compreensão da Linguagem Conversacional (CLU):  permite que a IA entenda a intenção do usuário mesmo em frases coloquiais. Para um modelo eficaz está na
+qualidade e na diversidade dos exemplos de treinamento. Precisamos fornecer  exemplo diferente como: "Quero um café" e "Pode me trazer uma xícara de café?".
+
+
+Azure Speech Studio: Anotações de Prática
+
+-Fala pra Texto (Speech-to-Text): A transcrição é super precisa, mesmo em tempo real. A qualidade do áudio faz toda a diferença. Treinando o modelo com termos específicos
+do seu trabalho (tipo jargões médicos), a precisão aumenta.
+
+-Texto pra Fala (Text-to-Speech): Pra transformar texto em uma áudio, usei uma linguagem chamada SSML (Speech Synthesis Markup Language), permite ajustar a entonação, o ritmo
+e a emoção da voz sintetizada.É fundamental pra a voz ficar menos robótica e a conversa ficar mais natural.
+
+-Transcrição de Conversas: Permite diferenciar as falas de múltiplos participantes em uma mesma gravação.Esta funcionalidade é extremamente útil para automatizar a
+transcrição de reuniões, entrevistas ou sessões de suporte ao cliente, atribuindo cada fala ao locutor correto.
+
+
+
+
+
+
+
+
+
